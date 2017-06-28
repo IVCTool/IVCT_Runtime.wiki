@@ -17,7 +17,7 @@ The badge for the HelloWorld example looks like:
         "id"              : "HelloWorld",
         "name"            : "HelloWorld Tutorial Badge",
         "description"     : "This is a simple example for capability badge to thest the compliance of an federate to the hello world federation.",
-        "graphics"        : "/some/icon.png",
+        "graphics"        : "some\\icon.png",
         "tsRunTimeFolder" : "TS_HelloWorld\\TS_HelloWorld\\bin",
         "dependency"      : ["HLA_BASE_2016"],
         "requirements"    : [
