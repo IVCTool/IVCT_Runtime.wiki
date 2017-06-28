@@ -34,4 +34,4 @@ The badge for the HelloWorld example looks like:
         ]
     }
 
-Please note that this is a serialized JSON representation. That means that escape characters need to be quoted. 
+Please note that this is a serialized JSON representation. That means that escape characters need to be quoted. Each interoperability requirement is defined by a unique identification ("id"), a description of the requirement ("description") and the fully qualified name of the executable test case to test the requirement ("TC"). 
