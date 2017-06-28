@@ -1,4 +1,4 @@
-Inside the IVCT runtime folder there is a folder with the name 'Badges'. This folder contains a list of all known interoperability badges. Each badge is defined by json file, where the file name is <badge-id>.json. This looks like:
+Inside the IVCT runtime folder there is a folder with the name 'Badges'. This folder contains a list of all known interoperability badges. Each badge is defined by a json file, where the file name is <badge-id>.json. This looks like:
 
 * HelloWorld.json
 * HLA-BASE-2016.json
@@ -33,3 +33,5 @@ The badge for the HelloWorld example looks like:
             }
         ]
     }
+
+Please note that this is a serialized JSON representation. That means that escape characters need to be quoted. 
