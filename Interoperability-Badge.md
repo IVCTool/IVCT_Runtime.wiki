@@ -1,0 +1,35 @@
+Inside the IVCT runtime folder there is a folder with the name 'Badges'. This folder contains a list of all known interoperability badges. Each badge is defined by json file, where the file name is <badge-id>.json. This looks like:
+
+* HelloWorld.json
+* HLA-BASE-2016.json
+* HLA-Declaration-2016.json
+* HLA-Object-2016.json
+* HLA-Services-2016.json
+* HLA-Verification-2016.json
+* RPR-AGG-2016.json
+* RPR-ENTITY-2016.json
+
+The badge files are containing the unique identifier for a badge ("id"), a short name describing the badge ("name"), a desription of the purpose ("description"), the name picture file used as visual key for the badge ("graphics"), the run time folder where the test cases for this badge are to be executed ("tsRunTimeFolder"), a list of dependend badges ("dependency"), and finally a list of interoperability requirements included in the badge ("requirements").
+
+The badge for the HelloWorld example looks like:
+
+`{`
+        `"id"                    :       "HelloWorld",`
+        `"name"                  :       "HelloWorld Tutorial Badge",`
+        `"description"   :       "This is a simple example for capability badge to thest the compliance of an federate to the hello world federation.",`
+        `"graphics"              :       "/some/icon.png",`
+        `"tsRunTimeFolder":      "TS_HelloWorld\\TS_HelloWorld\\bin",`
+        `"dependency"    :       ["HLA_BASE_2016"],`
+                        `"requirements"  :       [`
+                `{`
+                        `"id"                    :       "IR-HW-0001",`
+                        `"description"   :       "Test population growing rate",`
+                        `"TC"                    :       "de.fraunhofer.iosb.tc_helloworld.TC0001"`
+                `},`
+                `{`
+                        `"id"                    :       "IP-HW-0002",`
+                        `"description"   :       "Test inter-country communication",`
+                        `"TC"                    :       "de.fraunhofer.iosb.tc_helloworld.TC0002"`
+                `}`
+        `]`
+`}`
