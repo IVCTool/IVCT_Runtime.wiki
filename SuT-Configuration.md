@@ -10,3 +10,5 @@ The conformance statement for the helloWorld federate looks like:
         "vendor"       : "Fraunhofer IOSB",
         "badge"        : ["HelloWorld"]
     }
+
+For each interoperability badge given in the compliance statement, there needs to be subfolder with the name of the badge inside the SuT folder. For the helloWorld example this would be the 'HelloWorld' folder. Inside the SuT badges folders are will be the test case parameter file. This is again a JSON file named 'TcParam.json'.
