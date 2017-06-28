@@ -21,15 +21,15 @@ The badge for the HelloWorld example looks like:
         "tsRunTimeFolder" : "TS_HelloWorld\\TS_HelloWorld\\bin",
         "dependency"      : ["HLA_BASE_2016"],
         "requirements"    : [
-                {
-                    "id"            : "IR-HW-0001",
-                    "description"   : "Test population growing rate",
-                    "TC"            : "de.fraunhofer.iosb.tc_helloworld.TC0001"
-                },
-                {
-                    "id"            : "IP-HW-0002",
-                    "description"   : "Test inter-country communication",
-                    "TC"            : "de.fraunhofer.iosb.tc_helloworld.TC0002"
+            {
+                "id"            : "IR-HW-0001",
+                "description"   : "Test population growing rate",
+                "TC"            : "de.fraunhofer.iosb.tc_helloworld.TC0001"
+            },
+            {
+                "id"            : "IP-HW-0002",
+                "description"   : "Test inter-country communication",
+                "TC"            : "de.fraunhofer.iosb.tc_helloworld.TC0002"
             }
         ]
     }
