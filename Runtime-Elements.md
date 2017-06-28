@@ -1,0 +1,1 @@
+The IVCT runtime elements are needed for the definition of hte interoperability badges and the configured system under tests. 
