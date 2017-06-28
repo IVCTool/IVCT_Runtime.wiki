@@ -1,1 +1,1 @@
-The IVCT runtime elements are needed for the definition of hte interoperability badges and the configured system under tests. 
+The IVCT runtime elements are needed for the definition of the interoperability badges and the configured system under tests. In the current version of the IVCT framework, the runtime elements are created manually. In a future release, this will be done by the Command module which is used by the graphical and the command line interface tools.
