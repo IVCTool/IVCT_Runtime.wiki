@@ -9,7 +9,7 @@ Inside the IVCT runtime folder there is a folder with the name 'Badges'. This fo
 * RPR-AGG-2016.json
 * RPR-ENTITY-2016.json
 
-The badge files are containing the unique identifier for a badge ("id"), a short name describing the badge ("name"), a desription of the purpose ("description"), the name picture file used as visual key for the badge ("graphics"), the run time folder where the test cases for this badge are to be executed ("tsRunTimeFolder"), a list of dependend badges ("dependency"), and finally a list of interoperability requirements included in the badge ("requirements").
+The badge files are containing the unique identifier for a badge ("id"), a short name describing the badge ("name"), a desription of the purpose ("description"), the name of a picture file used as visual key for the badge ("graphics"), the run time folder where the test cases for this badge are to be executed ("tsRunTimeFolder"), a list of dependend badges ("dependency"), and finally a list of interoperability requirements included in the badge ("requirements").
 
 The badge for the HelloWorld example looks like:
 
