@@ -1,9 +1,9 @@
-Welcome to the example configuration wiki for the IVCT deployment.
+Welcome to the example configuration wiki for the IVCT deployment. This wiki explaines the [[Runtime Elements]], which are [[Interoperability Badge]] definitions and the [[SuT Configuration]] list.
 
-Set the global variable IVCT_HOME is used for the test engine bat-file to configure the test suites.
-
-The Badges folder contains the definitions files for the interoperability requirements of the existing badges
-
-The IVCTsut folder contains the system under test configurations and the results from the test cases within the capability badges.
-
-The TC folder contains a typical configuration to execute the test engine
+It is recommended to include the executable tools also in the IVCT runtime folder. These are not included in this repository, because they are build and distributed seperately. The requred tools are:
+* TC: The test engine for run the executable test cases
+* LogSing: The logging and reporting process to created protocol information for the test case executions.
+* ActiveMQ: The JMS Broker used for the IVCT internal communication
+* Tomcat: Web Application server for the grapical user interface
+ 
+In the current version the global variable IVCT_HOME is used for the test engine bat-file to include the libraries for the test suites.
