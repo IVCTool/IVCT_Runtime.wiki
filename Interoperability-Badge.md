@@ -14,22 +14,22 @@ The badge files are containing the unique identifier for a badge ("id"), a short
 The badge for the HelloWorld example looks like:
 
     {
-        "id"                    :       "HelloWorld",
-        "name"                  :       "HelloWorld Tutorial Badge",
-        "description"   :       "This is a simple example for capability badge to thest the compliance of an federate to the hello world federation.",
-        "graphics"              :       "/some/icon.png",
-        "tsRunTimeFolder":      "TS_HelloWorld\\TS_HelloWorld\\bin",
-        "dependency"    :       ["HLA_BASE_2016"],
-                        "requirements"  :       [
+        "id"              : "HelloWorld",
+        "name"            : "HelloWorld Tutorial Badge",
+        "description"     : "This is a simple example for capability badge to thest the compliance of an federate to the hello world federation.",
+        "graphics"        : "/some/icon.png",
+        "tsRunTimeFolder" : "TS_HelloWorld\\TS_HelloWorld\\bin",
+        "dependency"      : ["HLA_BASE_2016"],
+        "requirements"    : [
                 {
-                        "id"                    :       "IR-HW-0001",
-                        "description"   :       "Test population growing rate",
-                        "TC"                    :       "de.fraunhofer.iosb.tc_helloworld.TC0001"
+                    "id"            : "IR-HW-0001",
+                    "description"   : "Test population growing rate",
+                    "TC"            : "de.fraunhofer.iosb.tc_helloworld.TC0001"
                 },
                 {
-                        "id"                    :       "IP-HW-0002",
-                        "description"   :       "Test inter-country communication",
-                        "TC"                    :       "de.fraunhofer.iosb.tc_helloworld.TC0002"
-                }
+                    "id"            : "IP-HW-0002",
+                    "description"   : "Test inter-country communication",
+                    "TC"            : "de.fraunhofer.iosb.tc_helloworld.TC0002"
+            }
         ]
     }
