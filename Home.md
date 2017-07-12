@@ -11,6 +11,7 @@ It is recommended to include the executable tools also in the IVCT runtime folde
 The bat files for the test case engine (e.g. TC-0-3.1) need to be extended by the test suite and the RTI libraries. In a given example configuration this would look like:
 
     set RTI=C:\Program Files\prti1516e\lib\prti1516e.jar
+    set IVCT_TS_HOME=c:\IVCT_Runtime\TS_HOME
     set ETC_FRA_Common=%IVCT_TS_HOME%\ETC-Common\ETC_FRA_Common\ETC_FRA_Common\build\libs\ETC_FRA_Common-0.0.1.jar;%IVCT_TS_HOME%\ETC-Common\ETC_FRA_Common\ETC_FRA_Common\libs\*
     set TS_CS_Verification=%IVCT_TS_HOME%\TS_CS_Verification\TS_CS_Verification\build\libs\TS_CS_Verification-0.0.1.jar
     set TS_HLA_Declaration=%IVCT_TS_HOME%\TS_HLA_Declaration\TS_HLA_Declaration\build\libs\TS_HLA_Declaration-0.0.1.jar
