@@ -1,4 +1,4 @@
-Welcome to the example configuration wiki for the IVCT deployment. This wiki explains the runtime elements for the IVCT framework, which are [[Interoperability Badge]] definitions and the [[SuT Configuration]] list. A [[Properties file] is used to define the required settings. 
+Welcome to the example configuration wiki for the IVCT deployment. This wiki explains the runtime elements for the IVCT framework, which are [[Interoperability Badge]] definitions and the [[SuT Configuration]] list. A [[Properties file]] is used to define the required settings. 
 
 The file structure and the content of the files are currently edited manually. In future versions of the IVCT framework this will be done by the command line and graphical user interfaces. 
 
