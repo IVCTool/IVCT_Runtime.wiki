@@ -1,4 +1,4 @@
-The IVCT user interfaces are using a property file (called IVCT.properties) to configure the location of the definition files. An example of this file looks like:
+The IVCT user interfaces (UI and GUI) are using a property file called IVCT.properties to configure the location of the definition files. An example of this file looks like:
 
 
     #IVCT Properties File
