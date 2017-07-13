@@ -1,4 +1,6 @@
-Welcome to the example configuration wiki for the IVCT deployment. This wiki explains the runtime elements for the IVCT framework, which are [[Interoperability Badge]] definitions, the [[Test Suite Runtime Folder]] depoyments, and the [[SuT Configuration]] list. A [[Properties file]] is used to define the required settings. 
+Welcome to the example configuration wiki for the IVCT deployment. This wiki explains the runtime elements for the IVCT framework, which are [[Interoperability Badge]] definitions, the [[Test Suite Runtime Folder]] depoyments, and the [[SuT Configuration]] list. 
+
+A [[Properties file]] is used to define the required settings. This property file will be located within the user interface component. This can be the bin-folder in the UI deployment, or the bin-folder within the Apache Tomcat installation.
 
 The file structure and the content of the files are currently edited manually. In future versions of the IVCT framework this will be done by the command line and graphical user interfaces. 
 
