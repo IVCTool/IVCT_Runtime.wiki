@@ -14,3 +14,5 @@ The IVCT user interfaces (UI and GUI) are using a property file called IVCT.prop
     messaging.host=localhost
     messaging.port=61616
     jmstestrunner.queue=commands
+
+Please note, if you want to use the Windows style file separator '\', you need to use the escape char ('\\').
