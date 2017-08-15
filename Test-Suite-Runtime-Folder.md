@@ -14,6 +14,7 @@ Pleae note that the folders are containing a release number, to allow the distin
 For the HelloWorld test suite this would look like:
 
     bin/
+        .
     lib/
        TS_HelloWorld-0.4.1.jar
 
