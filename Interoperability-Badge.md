@@ -14,7 +14,7 @@ The badge files are containing the unique identifier for a badge ("id"), a short
 The badge for the HelloWorld example looks like:
 
     {
-        "id"              : "HelloWorld",
+        "id"              : "HelloWorld-0.4.1",
         "name"            : "HelloWorld Tutorial Badge",
         "description"     : "This is a simple example for capability badge to thest the compliance of an federate to the hello world federation.",
         "tsRunTimeFolder" : "TS_HelloWorld-0.4.1/bin",
