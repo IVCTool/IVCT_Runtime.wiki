@@ -12,6 +12,7 @@ In an example configuration such a folder would contain the following test suite
 Pleae note that the folders are containing a release number, to allow the distinuish between different version. It is recommended to use the deployment packages created by the Gradle build process for these installations. They will typically contain a "lib" folder with all implementation jar files, and a "bin" folder with additional resource files.
 
 For the HelloWorld test suite this would look like:
+
     bin/
     lib/
        TS_HelloWorld-0.4.1.jar
