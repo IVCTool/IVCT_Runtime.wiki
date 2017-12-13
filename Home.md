@@ -19,7 +19,10 @@ To enable the internal communication between all IVCT components, the JMS broker
 
 After this initialization all the IVCT components may be started by their batch files.
 
-    .\TC.exec-1.0.0\bin\TC.exec.bat
+    start .\TC.exec-1.0.0\bin\TC.exec.bat
+    start .\LogSink-1.0.0\bin\LogSink.bat
+    start .\UI-1.0.0\bin\UI.bat
 
+Alternativly the respective bat-files may be started directly from within the file explorer.
 
 # Web Application Startup Procedure
