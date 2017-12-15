@@ -2,7 +2,7 @@ Welcome to the example configuration wiki for the IVCT deployment. This wiki exp
 
 # Configuration
 
-A [[Properties file]] is used to define the required settings. This property file will be located in the IVCT run time folder as defined by the environment variable $(IVCT_CONF).
+A [[Properties file]] is used to define the required settings. This property file will be located in the IVCT run time folder as defined by the environment variable $(IVCT_CONF). You need to adapt the location the folders to your actual location. 
 
 The file structure and the content of the files are currently edited manually. In future versions of the IVCT framework this will be done by the command line and graphical user interfaces. 
 
