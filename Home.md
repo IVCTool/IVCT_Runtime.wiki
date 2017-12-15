@@ -26,3 +26,28 @@ After this initialization all the IVCT components may be started by their batch 
 Alternativly the respective bat-files may be started directly from within the file explorer.
 
 # Web Application Startup Procedure
+Like the command line startup, also the web application needs the ActiveMQ for the communication between the IVCT components:
+
+    .\apache-activemq-5.14.5\start.bat
+
+The next step is to start the tomcat server. All the IVCT components are already deployed within this installation. The tomcat server will started by the command:
+
+    .\apache-tomcat-7.0.78\bin\startup.bat
+
+When the tomcat server is up and running, all required IVCT components are ready als well. You can test the installation by starting the application manager with your prefered browser (the default user credentials are user: admin, password: admin): 
+
+    http://localhost:8080/manager/html
+
+Within the Tomcat Web Application Manager, you will see the IVCT components deployed as web applications. These are:
+* LogSink.webApp: This is simple interface for the report generator
+* TC.webApp: This is test case execution engine to run the tests
+* nato.ivct.gui.nato.ivct.gui.server: This is a backend server application to connect IVCT runtime with the tomcat installation. This component does not have a user interface
+* nato.ivct.gui.nato.ivct.gui.ui.html: This is the graphical user interface to be used to operate the IVCT
+
+To start the grapical user interface, you use the ULR:
+
+    http://localhost:8080/nato.ivct.gui.nato.ivct.gui.ui.html/
+
+This will bring you to the login screen with the user/password admin/admin. Please not that in the current version of the tool no user roles are defined. The login mechanism is included for future version.
+
+After login you will see the following page:
