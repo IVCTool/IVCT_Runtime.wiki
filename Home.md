@@ -15,7 +15,7 @@ It is recommended to include the executable tools also in the IVCT runtime folde
 # Command Line Startup Procedure
 To enable the internal communication between all IVCT components, the JMS broker need to be started first. This is done from the ActiveMQ folder by the following command:
 
-    .\apache-activemq-5.14.5\start.bat
+    .\apache-activemq-5.14.5\bin\activemq start
 
 After this initialization all the IVCT components may be started by their batch files.
 
@@ -28,7 +28,7 @@ Alternativly the respective bat-files may be started directly from within the fi
 # Web Application Startup Procedure
 Like the command line startup, also the web application needs the ActiveMQ for the communication between the IVCT components:
 
-    .\apache-activemq-5.14.5\start.bat
+    .\apache-activemq-5.14.5\bin\activemq start
 
 The next step is to start the tomcat server. All the IVCT components are already deployed within this installation. The tomcat server will started by the command:
 
