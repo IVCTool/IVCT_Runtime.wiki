@@ -32,7 +32,8 @@ Like the command line startup, also the web application needs the ActiveMQ for t
 
 The next step is to start the tomcat server. All the IVCT components are already deployed within this installation. The tomcat server will started by the command:
 
-    .\apache-tomcat-7.0.78\bin\startup.bat
+    cd .\apache-tomcat-7.0.78\bin\
+    startup.bat
 
 When the tomcat server is up and running, all required IVCT components are ready als well. You can test the installation by starting the application manager with your prefered browser (the default user credentials are user: admin, password: admin): 
 
