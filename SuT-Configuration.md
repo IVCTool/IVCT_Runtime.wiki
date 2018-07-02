@@ -20,7 +20,7 @@ For each interoperability badge given in the compliance statement, there needs t
         "sutFederateName" : "A"
     }
 
-For the helloWorld example this would look like:
+For the helloWorld example the folder structure would look as follows:
 
     |-- $(IVCT_TS_HOME_ID)/hw_iosb
         |-- CS.json
