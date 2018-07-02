@@ -11,14 +11,7 @@ The conformance statement for the helloWorld federate looks like:
 	"badge"	       : ["HelloWorld-1.0.1", "TS_HLA_EncodingRulesTester-2017", "HLA-BASE-2017"]
     }
 
-For each interoperability badge given in the compliance statement, there needs to be subfolder with the name of the badge inside the SuT folder. For the helloWorld example this would look like:
-
-    * $(IVCT_TS_HOME_ID)/hw_iosb
-      * * HelloWorld-1.0.1
-      * * TS_HLA_EncodingRulesTester-2017", 
-      * * HLA-BASE-2017
-
-Inside the SuT badges folders will be the test case parameter file. This is again a JSON file named `TcParam.json`. This file contains the parameters required by the badge as a serialized JSON object. for the HelloWorld badge is looks like:
+For each interoperability badge given in the compliance statement, there needs to be subfolder with the name of the badge inside the SuT folder. Inside the SuT badges folders will be the test case parameter file. This is again a JSON file named `TcParam.json`. This file contains the parameters required by the badge as a serialized JSON object. for the HelloWorld badge is looks like:
 
     {
         "federationName" : "HelloWorld",
@@ -26,3 +19,14 @@ Inside the SuT badges folders will be the test case parameter file. This is agai
         "rtiPort" : "8989",
         "sutFederateName" : "A"
     }
+
+For the helloWorld example this would look like:
+
+    |-- $(IVCT_TS_HOME_ID)/hw_iosb
+        |-- CS.json
+        |-- HelloWorld-1.0.1
+            |-- TcParam.json
+        |-- TS_HLA_EncodingRulesTester-2017", 
+            |-- TcParam.json
+        |-- HLA-BASE-2017
+            |-- TcParam.json
