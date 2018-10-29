@@ -4,6 +4,12 @@ Welcome to the example configuration wiki for the IVCT deployment. This wiki exp
 
 A [[Properties file]] is used to define the required settings. This property file will be located in the IVCT run time folder as defined by the environment variable $(IVCT_CONF). You need to adapt the location the folders to your actual location. 
 
+The required *.jar files for the RTI have to be set in the $(LRC_CLASSPATH) environment variable.
+
+An example for the Pitch RTI is:
+
+set LRC_CLASSPATH=C:\Program Files\prti1516e\lib\booster1516.jar;C:\Program Files\prti1516e\lib\ewert.jar;C:\Program Files\prti1516e\lib\prti1516e.jar;C:\Program Files\prti1516e\lib\prticore.jar;C:\Program Files\prti1516e\lib\sigar.jar;C:\Program Files\prti1516e\lib\webgui2-protocol.jar;C:\Program Files\prti1516e\lib\wrapper.jar
+
 The file structure and the content of the files are currently edited manually. In future versions of the IVCT framework this will be done by the command line and graphical user interfaces. 
 
 It is recommended to include the executable tools also in the IVCT runtime folder. These are not included in this repository, because they are build and distributed seperately. The requred tools are:
