@@ -8,7 +8,7 @@ The required *.jar files for the RTI have to be set in the $(LRC_CLASSPATH) envi
 
 An example for the Pitch RTI is:
 
-set LRC_CLASSPATH=C:\Program Files\prti1516e\lib\booster1516.jar;C:\Program Files\prti1516e\lib\ewert.jar;C:\Program Files\prti1516e\lib\prti1516e.jar;C:\Program Files\prti1516e\lib\prticore.jar;C:\Program Files\prti1516e\lib\sigar.jar;C:\Program Files\prti1516e\lib\webgui2-protocol.jar;C:\Program Files\prti1516e\lib\wrapper.jar
+    set LRC_CLASSPATH=C:\Program Files\prti1516e\lib\prti1516e.jar
 
 The file structure and the content of the files are currently edited manually. In future versions of the IVCT framework this will be done by the command line and graphical user interfaces. 
 
