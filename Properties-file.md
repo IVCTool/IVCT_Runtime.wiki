@@ -9,10 +9,10 @@ The IVCT user interfaces (UI and GUI) are using a property file called IVCT.prop
     IVCT_BADGE_HOME_ID=C:/IVCT_Runtime/Badges
 
     ivctcommander.queue=commands
-    messaging.user=admin
-    messaging.password=password
-    messaging.host=localhost
-    messaging.port=61616
+    ACTIVEMQ_USER=admin
+    ACTIVEMQ_PASSWORD=password
+    ACTIVEMQ_HOST=localhost
+    ACTIVEMQ_PORT=61616
     jmstestrunner.queue=commands
 
 Please note, if you want to use the Windows style file separator '\\', you need to use the escape char (e.g. C:\\\\IVCT_Runtime\\\\Badges).
