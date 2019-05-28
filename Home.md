@@ -53,7 +53,7 @@ Within the Tomcat Web Application Manager, you will see the IVCT components depl
 
 To start the grapical user interface, you use the ULR:
 
-    http://localhost:8080/nato.ivct.gui.nato.ivct.gui.ui.html/
+    http://localhost:8080/ivct.gui.ui.html/
 
 This will bring you to the login screen with the user/password admin/admin. Please not that in the current version of the tool no user roles are defined. The login mechanism is included for future version.
 
