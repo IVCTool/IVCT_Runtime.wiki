@@ -25,16 +25,16 @@ To enable the internal communication between all IVCT components, the JMS broker
 
 After this initialization all the IVCT components may be started by their batch files.
 
-    start .\TC.exec-1.0.0\bin\TC.exec.bat
-    start .\LogSink-1.0.0\bin\LogSink.bat
-    start .\UI-1.0.0\bin\UI.bat
+    start .\TC.exec-2.0.1\bin\TC.exec.bat
+    start .\LogSink-2.0.1\bin\LogSink.bat
+    start .\UI-2.0.1\bin\UI.bat
 
 Alternativly the respective bat-files may be started directly from within the file explorer.
 
 # Web Application Startup Procedure
 Like the command line startup, also the web application needs the ActiveMQ for the communication between the IVCT components:
 
-    .\apache-activemq-5.14.5\bin\activemq start
+    .\apache-tomcat-8.5.40\bin\activemq start
 
 The next step is to start the tomcat server. All the IVCT components are already deployed within this installation. The tomcat server will started by the command:
 
