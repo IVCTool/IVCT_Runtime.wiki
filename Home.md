@@ -58,4 +58,5 @@ To start the grapical user interface, you use the ULR:
 This will bring you to the login screen with the user/password admin/admin. Please not that in the current version of the tool no user roles are defined. The login mechanism is included for future version.
 
 After login you will see the following page:
+
 ![Badge View](BadgeView.PNG)
