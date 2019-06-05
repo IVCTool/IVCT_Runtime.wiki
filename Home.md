@@ -60,3 +60,5 @@ This will bring you to the login screen with the user/password admin/admin. Plea
 After login you will see the following page:
 
 ![Badge View](BadgeView.PNG)
+
+More information on using the tool can be found in https://github.com/IVCTool/IVCT_Framework/wiki/Graphical-User-Interface
